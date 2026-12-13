@@ -5,7 +5,7 @@ namespace CatCraft
     public static class Config
     {
         // 游戏版本
-        public const string VERSION = "3.1 Pre-Release 7";
+        public const string VERSION = "3.1 Pre-Release 6";
         public const string GAME_NAME = "CatCraft";
         
         // 物理配置
